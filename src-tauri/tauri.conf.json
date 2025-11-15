@@ -14,8 +14,8 @@
       {
         "label": "tray_widget",
         "title": "Tray Widget",
-        "width": 300,
-        "height": 200,
+        "width": 360,
+        "height": 480,
         "decorations": false,
         "resizable": false,
         "skipTaskbar": true,

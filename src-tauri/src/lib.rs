@@ -139,7 +139,7 @@ pub fn run() {
                                 }
                                 Ok(false) | Err(_) => {
                                     // Position the window above the system tray icon
-                                    let window_size = window.outer_size().unwrap_or(PhysicalSize::new(300, 200));
+                                    let window_size = window.outer_size().unwrap_or(PhysicalSize::new(360, 480));
                                     
                                     // Get tray icon position and size
                                     let tray_x = rect.position.to_logical::<f64>(1.0).x as i32;
